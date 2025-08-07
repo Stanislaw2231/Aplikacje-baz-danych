@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# 
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{9285042C-8A10-4C29-998E-B6D5D63F192F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApplication1", "..\test\WebApplication1\WebApplication1.csproj", "{D9875863-3117-4764-8602-74726961B87D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9285042C-8A10-4C29-998E-B6D5D63F192F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9285042C-8A10-4C29-998E-B6D5D63F192F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9285042C-8A10-4C29-998E-B6D5D63F192F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9285042C-8A10-4C29-998E-B6D5D63F192F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D9875863-3117-4764-8602-74726961B87D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9875863-3117-4764-8602-74726961B87D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9875863-3117-4764-8602-74726961B87D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9875863-3117-4764-8602-74726961B87D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
